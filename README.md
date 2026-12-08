@@ -9,9 +9,7 @@ Computer Science & Automation Engineering student at Politecnico di Bari, freela
 - 🛰️ **Co-founder of [CentauriNET](https://www.centaurinet.it):** an early-stage project on on-board AI for deep-space missions
 - 🔌 **Learning:** embedded systems — C, bare-metal ARM, RTOS
 - 💻 **Freelance:** websites and web apps for clients
-
-### 📡 Radio & Antennas
-- Used V-dipole antennas with an RTL-SDR and SatDump to receive and decode images from the Meteor-M2 weather satellites
+- 📡 **Radio:** experimenting with SDR and antennas to receive signals from satellites and from space — so far, images from the Meteor-M2 weather satellites decoded with an RTL-SDR and SatDump
 
 ### 🎓 Education
 - **BSc in Computer Science & Automation Engineering** — Politecnico di Bari
