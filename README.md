@@ -21,7 +21,7 @@ Computer Science & Automation Engineering student at Politecnico di Bari, freela
 <summary><b>🧠 What I studied during my BSc</b></summary>
 
 - **Math & Signals:** calculus, linear algebra, ODEs, Fourier / Laplace / Z transforms, LTI systems, sampling & quantization
-- **Probability & Statistics:** **probability distributions** (discrete & continuous), random variables, stochastic processes
+- **Probability & Statistics:** probability distributions (discrete & continuous), random variables, stochastic processes
 - **Computer Science:** algorithms & data structures, OOP, operating systems, computer architecture, distributed & concurrent systems, machine learning
 - **Networks & Communications:** TCP/IP, digital communications, analog & digital modulation, cybersecurity
 - **Electronics & Physics:** electromagnetism, wave propagation, electronics
