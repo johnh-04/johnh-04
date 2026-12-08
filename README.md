@@ -10,7 +10,7 @@ Computer Science & Automation Engineering student at Politecnico di Bari, freela
 - 🔌 **Learning:** embedded systems — C, bare-metal ARM, RTOS
 - 💻 **Freelance:** websites and web apps for clients
 
-### 📡 Radio & antennas
+### 📡 Radio & Antennas
 - Used V-dipole antennas with an RTL-SDR and SatDump to receive and decode images from the Meteor-M2 weather satellites
 
 ### 🎓 Education
