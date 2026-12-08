@@ -1,150 +1,30 @@
-# 🚀 About Me
+# Hi, I'm Giovanni Pio (Vanni) 👋
 
-👋 Hey! I'm **Giovanni Pio Martello**, a Computer Science & Automation Engineering student focused on software
-systems, AI, and space technologies.
-Freelance web developer building custom websites and web applications with scalable architecture and performance-oriented design.
+Computer Science & Automation Engineering student at Politecnico di Bari, freelance web developer and radio amateur. I'm working toward becoming a Space Systems Engineer on exploration probes.
 
-💻 Freelance Web Developer • 🤖 AI & Robotics Enthusiast • 🌌 Space Systems Explorer
+### 🔭 Now
+- 🎓 **Thesis:** machine-learning detection of gamma-ray bursts in NASA Fermi GBM data ([DeepGRB](https://github.com/johnh-04/DeepGRB)), adapting the classifier for constrained on-board hardware
+- 🛰️ **Co-founder of [CentauriNET](https://www.centaurinet.it):** an early-stage project on on-board AI for deep-space missions
+- 🔌 **Learning:** embedded systems — C, bare-metal ARM, RTOS
+- 💻 **Freelance:** websites and web apps for clients
 
----
+### 📡 Radio & antennas
+- Used V-dipole antennas with an RTL-SDR and SatDump to receive and decode images from the Meteor-M2 weather satellites
 
-## 🧠 What I'm Into
+<details>
+<summary><b>🧠 What I studied during my BSc</b></summary>
 
-- 🤖 Artificial Intelligence
-- 🌌 Space Technologies & Astrophysics Applications
-- 📡 Telecommunications & Satellite Systems
-- 💻 Full-Stack Web Development
-- 🔌 Embedded Systems & Electronics
-- 🌐 IoT (Internet of Things)
-- ⚡ Edge Computing & Distributed Intelligence
-- 🧪 Quantum Computing
-- ⚙️ Automation & Intelligent Control Systems
+- **Math & Signals:** calculus, linear algebra, ODEs, Fourier / Laplace / Z transforms, LTI systems, sampling & quantization
+- **Probability & Statistics:** random variables, stochastic processes
+- **Computer Science:** algorithms & data structures, OOP, operating systems, computer architecture, distributed & concurrent systems, machine learning
+- **Networks & Communications:** TCP/IP, digital communications, analog & digital modulation, cybersecurity
+- **Electronics & Physics:** electromagnetism, wave propagation, electronics
+- **Automation:** control systems, electrical machines, industrial automation, Petri nets & automata, PLC basics
 
----
+</details>
 
-## 🔭 Currently
+### ⚒️ Tools
+Python · C · Java · JavaScript · PHP · SQL · MATLAB / Simulink · Linux · Git · Docker · Arduino · RTL-SDR
 
-- 📚 Pursuing BSc in Computer Science & Automation Engineering @ POLIBA
-- 🧑‍💻 Building real-world web projects for clients
-- 🚀 Exploring AI × Space × Robotics integration
-- 🛠️ Improving engineering, software, and system design skills
-
----
-
-## ⚒️ Tech Stack
-
-### 💻 Programming Languages
-JavaScript • Python • PHP • Java • C • MATLAB • SQL
-
-### 🌐 Web Development
-HTML • CSS • Node.js • Express  
-REST APIs • WebSockets • CRUD • Client-Server Architecture
-
-### 🗄️ Databases
-MySQL • MongoDB • PL/SQL
-
-### ⚙️ Tools & Platforms
-Linux • Git • Docker • Simulink • Packet Tracer • Multisim
-
-### 🤖 Robotics & Embedded Systems
-Arduino • Embedded Systems • IoT
-
----
-
-## 🧠 Engineering & Computer Science Foundations
-
-### 📐 Mathematics & Foundations
-- Differential & Integral Calculus (single & multivariable)
-- Linear Algebra (matrices, vectors, vector spaces)
-- Differential Equations (ODE)
-
-### 🔁 Signal Processing & Transforms
-- Fourier Transform (frequency domain analysis)
-- Laplace Transform (continuous-time systems)
-- Z Transform (discrete-time systems, ADC/DAC systems)
-
-### 📊 Signals & Systems
-- LTI systems
-- Impulse response
-- Convolution
-- Sampling & Quantization
-
-### 🎲 Probability & Statistics
-- Probability theory fundamentals
-- Random variables & stochastic processes
-- Probability distributions
-
-### 💻 Computer Science Fundamentals
-- Algorithms & Data Structures
-- Object-Oriented Programming (OOP)
-- Machine Learning
-- Operating Systems fundamentals
-- Computer Architecture
-- Distributed Systems
-- Concurrent Computing
-
-### 🌐 Networking & Security
-- Computer Networks design & management
-- TCP/IP & Internet protocols
-- Cybersecurity fundamentals
-- Digital Communication systems
-- Analog & digital modulation techniques
-
-### 🔌 Electronics & Physics
-- Electromagnetism fundamentals
-- Wave propagation
-- Electronics principles
-
----
-
-## ⚙️ Core Automation Engineering Knowledge
-
-- Mechanical systems fundamentals
-- Electrical machines (transformers, synchronous & asynchronous motors)
-- Control systems fundamentals
-- Industrial automation systems
-- Petri Nets & automata theory
-- PLC programming basics
-
----
-
-## 🧠 Soft Skills
-
-- 🧩 Problem Solving & Analytical Thinking
-- ⚡ Fast Learning & Self-Directed Study
-- 🤝 Leadership & Team Collaboration
-- 🚀 Entrepreneurial Mindset
-- 🗣️ Technical Communication
-- 🔍 Teaching & Mentoring
-
----
-
-## 💼 Work
-
-💻 I build **custom websites and web applications** as a freelancer.
-
-From landing pages to full-stack systems, I focus on:
-- clean architecture
-- performance
-- usability
-- scalability
-
----
-
-## 📊 Mindset
-
-> "If it is worth doing, it is worth doing right."
-
-I like turning ideas into working systems by combining software, electronics, and intelligent logic.
-
----
-
-## 🌐 Links
-
-- 🌍 Portfolio: *www.gpmartello.com*
-- 📧 Email: *vannimart74@gmail.com*
-- 🧑‍💻 GitHub: *you are here*
-
----
-
-⭐ Always learning. Always building.
+### 🌐 Links
+[Portfolio](https://gpmartello.com) · [CentauriNET](https://www.centaurinet.it) · [LinkedIn](https://www.linkedin.com/in/giovanni-pio-martello/) · vannimart74@gmail.com
