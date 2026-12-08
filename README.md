@@ -25,7 +25,7 @@ Computer Science & Automation Engineering student at Politecnico di Bari, freela
 - **Probability & Statistics:** probability distributions (discrete & continuous), random variables, stochastic processes
 - **Computer Science:** algorithms & data structures, OOP, relational databases, operating systems, computer architecture, distributed & concurrent systems, machine learning
 - **Networks & Communications:** TCP/IP, digital communications, analog & digital modulation, cybersecurity
-- **Electronics & Physics:** electromagnetism, wave propagation, electronics, electronic measurements & instrumentation
+- **Electronics & Physics:** electromagnetism, wave propagation, circuits, electronic measurements & instrumentation
 - **Automation:** analog & digital control systems, mechanics of machines, electrical machines, industrial automation, Petri nets & automata, PLC basics
 
 </details>
