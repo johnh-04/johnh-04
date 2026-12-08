@@ -2,7 +2,7 @@
 
 Computer Science & Automation Engineering student at Politecnico di Bari, freelance web developer and radio amateur. I'm working toward becoming a Space Systems Engineer on exploration probes.
 
-🌌 Space has always been my passion: astrophysics, radio astronomy and the probes that carry our curiosity across the Solar System. Most of what I build and study points, one way or another, at the sky.
+🌌 Space has always been my passion: astrophysics, radio astronomy and the probes that carry our curiosity across the Solar System — the Voyagers above all. Most of what I build and study points, one way or another, at the sky.
 
 ### 🔭 Now
 - 🎓 **Thesis:** machine-learning detection of gamma-ray bursts in NASA Fermi GBM data ([DeepGRB](https://github.com/johnh-04/DeepGRB)), adapting the classifier for constrained on-board hardware
@@ -19,9 +19,10 @@ Computer Science & Automation Engineering student at Politecnico di Bari, freela
 
 <details>
 <summary><b>🧠 What I studied during my BSc</b></summary>
+<br>
 
 - **Math & Signals:** calculus, linear algebra, ODEs, Fourier / Laplace / Z transforms, LTI systems, sampling & quantization
-- **Probability & Statistics:** probability distributions (discrete & continuous), random variables, stochastic processes
+- **Probability & Statistics:** **probability distributions** (discrete & continuous), random variables, stochastic processes
 - **Computer Science:** algorithms & data structures, OOP, operating systems, computer architecture, distributed & concurrent systems, machine learning
 - **Networks & Communications:** TCP/IP, digital communications, analog & digital modulation, cybersecurity
 - **Electronics & Physics:** electromagnetism, wave propagation, electronics
