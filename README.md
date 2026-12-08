@@ -12,7 +12,7 @@ Computer Science & Automation Engineering student at Politecnico di Bari, freela
 - Used V-dipole antennas with an RTL-SDR and SatDump to receive and decode images from the Meteor-M2 weather satellites
 
 <details>
-<summary><b>🧠 What I studied during my BSc</b></summary>
+<summary><h3>🧠 What I studied during my BSc</h3></summary>
 
 - **Math & Signals:** calculus, linear algebra, ODEs, Fourier / Laplace / Z transforms, LTI systems, sampling & quantization
 - **Probability & Statistics:** random variables, stochastic processes
