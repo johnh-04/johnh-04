@@ -11,8 +11,12 @@ Computer Science & Automation Engineering student at Politecnico di Bari, freela
 ### 📡 Radio & antennas
 - Used V-dipole antennas with an RTL-SDR and SatDump to receive and decode images from the Meteor-M2 weather satellites
 
+### 🎓 Education
+- **BSc in Computer Science & Automation Engineering** — Politecnico di Bari
+- **High School Diploma in Information Technology** — IISS Luigi dell'Erba (100/100 cum laude)
+
 <details>
-<summary><h3>🧠 What I studied during my BSc</h3></summary>
+<summary><b>🧠 What I studied during my BSc</b></summary>
 
 - **Math & Signals:** calculus, linear algebra, ODEs, Fourier / Laplace / Z transforms, LTI systems, sampling & quantization
 - **Probability & Statistics:** random variables, stochastic processes
