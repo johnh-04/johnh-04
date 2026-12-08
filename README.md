@@ -8,8 +8,8 @@ Computer Science & Automation Engineering student at Politecnico di Bari, freela
 - 🎓 **Thesis:** machine-learning detection of gamma-ray bursts in NASA Fermi GBM data ([DeepGRB](https://github.com/johnh-04/DeepGRB)), adapting the classifier for constrained on-board hardware
 - 🛰️ **Co-founder of [CentauriNET](https://www.centaurinet.it):** an early-stage project on on-board AI for deep-space missions
 - 🔌 **Learning:** embedded systems — C, bare-metal ARM, RTOS
-- 💻 **Freelance:** websites and web apps for clients
 - 📡 **Radio:** experimenting with SDR and antennas to receive signals from satellites and from space — so far, images from the Meteor-M2 weather satellites decoded with an RTL-SDR and SatDump
+- 💻 **Freelance:** websites and web apps for clients
 
 ### 🎓 Education
 - **BSc in Computer Science & Automation Engineering** — Politecnico di Bari
