@@ -2,6 +2,8 @@
 
 Computer Science & Automation Engineering student at Politecnico di Bari, freelance web developer and radio amateur. I'm working toward becoming a Space Systems Engineer on exploration probes.
 
+🌌 Space has always been my passion: astrophysics, radio astronomy and the probes that carry our curiosity across the Solar System — the Voyagers above all. Most of what I build and study points, one way or another, at the sky.
+
 ### 🔭 Now
 - 🎓 **Thesis:** machine-learning detection of gamma-ray bursts in NASA Fermi GBM data ([DeepGRB](https://github.com/johnh-04/DeepGRB)), adapting the classifier for constrained on-board hardware
 - 🛰️ **Co-founder of [CentauriNET](https://www.centaurinet.it):** an early-stage project on on-board AI for deep-space missions
@@ -32,3 +34,7 @@ Python · C · Java · JavaScript · PHP · SQL · MATLAB / Simulink · Linux ·
 
 ### 🌐 Links
 [Portfolio](https://gpmartello.com) · [CentauriNET](https://www.centaurinet.it) · [LinkedIn](https://www.linkedin.com/in/giovanni-pio-martello/) · vannimart74@gmail.com
+
+---
+
+> *"If it is worth doing, it is worth doing right."*
