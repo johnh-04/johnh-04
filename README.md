@@ -35,7 +35,7 @@ Python · C · C++ · Java · JavaScript · PHP · SQL · MATLAB / Simulink · L
 [Portfolio](https://gpmartello.com) · [CentauriNET](https://www.centaurinet.it) · [LinkedIn](https://www.linkedin.com/in/giovanni-pio-martello/) · vannimart74@gmail.com
 
 <p align="center">
-  <img src="meteor-m2.png" alt="Southern Europe received from Meteor-M2 with an RTL-SDR and SatDump" width="100%">
+  <img src="meteor-m2.webp" alt="Southern Europe received from Meteor-M2 with an RTL-SDR and SatDump" width="100%">
   <br>
   <sub>📡 Southern Europe as received from a Meteor-M2 weather satellite with my RTL-SDR and decoded in SatDump</sub>
 </p>
