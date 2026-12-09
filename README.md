@@ -12,7 +12,7 @@ Computer Science & Automation Engineering student at Politecnico di Bari, freela
 - 💻 **Freelance:** websites and web apps for clients
 
 ### 🎓 Education
-- **BSc in Computer Science & Automation Engineering** — Politecnico di Bari (in progress, expected February 2027)
+- **BSc in Computer Science & Automation Engineering** — Politecnico di Bari (in progress)
 - **High School Diploma in Information Technology** — IISS Luigi dell'Erba (100/100 cum laude)
 
 <details>
