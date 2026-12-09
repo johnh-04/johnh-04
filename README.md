@@ -29,7 +29,7 @@ Computer Science & Automation Engineering student at Politecnico di Bari, freela
 </details>
 
 ### ⚒️ Tools
-Python · C · Java · JavaScript · PHP · SQL · MATLAB / Simulink · Linux · Git · Docker · Arduino · RTL-SDR
+Python · C · C++ · Java · JavaScript · PHP · SQL · MATLAB / Simulink · Linux · Git · Docker · Arduino · RTL-SDR
 
 ### 🌐 Links
 [Portfolio](https://gpmartello.com) · [CentauriNET](https://www.centaurinet.it) · [LinkedIn](https://www.linkedin.com/in/giovanni-pio-martello/) · vannimart74@gmail.com
