@@ -34,6 +34,7 @@ Python · C · C++ · Java · JavaScript · PHP · SQL · MATLAB / Simulink · L
 ### 🌐 Links
 [Portfolio](https://gpmartello.com) · [CentauriNET](https://www.centaurinet.it) · [LinkedIn](https://www.linkedin.com/in/giovanni-pio-martello/) · vannimart74@gmail.com
 
+<br>
 <p align="center">
   <img src="meteor-m2.webp" alt="Southern Europe received from Meteor-M2 with an RTL-SDR and SatDump" width="100%">
   <br>
